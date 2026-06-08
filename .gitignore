@@ -1,0 +1,34 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Secrets — NEVER commit these
+dashboard/.streamlit/secrets.toml
+**/secrets.toml
+**/*.key
+**/*.pem
+
+# Terraform state — contains sensitive infra details
+infra/**/.terraform/
+infra/**/terraform.tfstate
+infra/**/terraform.tfstate.backup
+infra/**/.terraform.lock.hcl
+
+# dbt
+osp_dbt/target/
+osp_dbt/dbt_packages/
+osp_dbt/logs/
+
+# AWS
+.aws/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,108 @@
+[0m15:24:57.739904 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DE4CAC7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DE4980B250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DE4EFAFC50>]}
+
+
+============================== 15:24:57.759019 | 1132931f-332c-4dc3-8415-a8c6c7b03427 ==============================
+[0m15:24:57.759019 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:24:57.760715 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Isuru\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init osp_dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:24:57.814955 [debug] [MainThread]: Starter project path: C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\include\starter_project
+[0m15:24:57.866555 [info ] [MainThread]: 
+Your new dbt project "osp_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:24:57.867804 [info ] [MainThread]: Setting up your profile.
+[0m15:25:21.422688 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:25:21.423452 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:25:21.424070 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:26:29.324981 [error] [MainThread]: Encountered an error:
+
+[0m15:26:29.333515 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ~~~~~~~~~~~~^
+        text, default=default, hide_input=hide_input, type=type
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+  File "C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m15:26:29.337562 [debug] [MainThread]: Command `dbt init` failed at 15:26:29.337154 after 91.89 seconds
+[0m15:26:29.338914 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DE501BB5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DE5022A570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DE5017FAC0>]}
+[0m15:26:29.340644 [debug] [MainThread]: Flushing usage events
+[0m15:26:31.617150 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:26:45.427462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028EAB0F7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028EA7E3B250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028EAD5DFC50>]}
+
+
+============================== 15:26:45.443073 | 2475d8ad-30ea-4e26-ac85-4337db2e0dd7 ==============================
+[0m15:26:45.443073 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:26:45.444401 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Isuru\\.dbt', 'invocation_command': 'dbt init osp_dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:26:45.496822 [info ] [MainThread]: A project called osp_dbt already exists here.
+[0m15:26:45.498724 [debug] [MainThread]: Command `dbt init` succeeded at 15:26:45.498470 after 0.37 seconds
+[0m15:26:45.499378 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028EAD4AED70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028EAD61BD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028EAD5A0E20>]}
+[0m15:26:45.500044 [debug] [MainThread]: Flushing usage events
+[0m15:26:47.385796 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:32:15.801861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D72B0B3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D727DFB250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D72D58BC50>]}
+
+
+============================== 15:32:15.817918 | 7e369c2a-ecc8-48df-927c-cbdb8bb38f51 ==============================
+[0m15:32:15.817918 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:32:15.819129 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Isuru\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init osp_dbt', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:32:15.873324 [debug] [MainThread]: Starter project path: C:\Users\Isuru\Desktop\Projects\open-source-pulse\venv\Lib\site-packages\dbt\include\starter_project
+[0m15:32:15.909542 [info ] [MainThread]: 
+Your new dbt project "osp_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:32:15.910881 [info ] [MainThread]: Setting up your profile.
+[0m15:32:20.792633 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:32:20.794135 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:32:20.795375 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:33:45.699098 [info ] [MainThread]: Profile osp_dbt written to C:\Users\Isuru\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:33:45.702979 [debug] [MainThread]: Command `dbt init` succeeded at 15:33:45.702592 after 90.30 seconds
+[0m15:33:45.704605 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D72E7DAFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D72DEAA210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D72E79FAC0>]}
+[0m15:33:45.705925 [debug] [MainThread]: Flushing usage events
+[0m15:33:47.773650 [debug] [MainThread]: An error was encountered while trying to flush usage events

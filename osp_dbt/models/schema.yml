@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: stg_hourly_events
+    description: "Hourly GitHub event counts by type"
+    columns:
+      - name: event_type
+        tests:
+          - not_null
+      - name: event_hour
+        tests:
+          - not_null
+      - name: event_count
+        tests:
+          - not_null
+
+  - name: stg_repo_stats
+    description: "Per-repo activity stats for 2026-01-01"
+    columns:
+      - name: repo_name
+        tests:
+          - not_null
+          - unique
+      - name: stars
+        tests:
+          - not_null
+
+  - name: stg_language_stats
+    description: "Programming language fork activity"
+    columns:
+      - name: language
+        tests:
+          - not_null
+          - unique
+      - name: fork_count
+        tests:
+          - not_null
+
+  - name: stg_ai_repos
+    description: "AI/ML repositories and their activity"
+    columns:
+      - name: repo_name
+        tests:
+          - not_null
+          - unique

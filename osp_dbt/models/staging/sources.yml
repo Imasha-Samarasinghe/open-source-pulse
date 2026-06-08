@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: OPEN_SOURCE_PULSE
+    schema: RAW
+    tables:
+      - name: raw_hourly_events
+      - name: raw_repo_stats
+      - name: raw_language_stats
+      - name: raw_ai_repos
