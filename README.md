@@ -66,8 +66,6 @@ GH Archive → AWS S3 → Databricks (PySpark) → Snowflake → dbt → Streaml
 ---
 
 
----
-
 ## Features
 
 * Infrastructure as Code using Terraform
